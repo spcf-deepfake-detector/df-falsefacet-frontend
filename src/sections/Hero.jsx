@@ -39,9 +39,73 @@ function hero() {
 
 					<button className="hero-primary-btn">
 						<UploadCloud size={18}/>
-						
-
+						Start Detection
 					</button>
+					<button className="hero-secondary-btn">
+						Learn More
+					</button>
+
+				</div>
+
+				<div className="hero-supported">
+					<span>
+						<FileImage size={16}/>
+							Image Detection
+					</span>
+					<span>
+						<Video size={16}/>
+							Video Detection
+					</span>
+
+
+				</div>
+
+			</div>
+
+			<div className="hero-visual">
+
+				<div className="hero-glow">
+
+					<div className="detection-card">
+
+						<div className="detection-header">
+							<ShieldCheck size={20}/>
+							<span>
+								FALSEFACET ANALYSIS
+							</span>
+							<div className="upload-icon">
+								<UploadCloud size={35}/>
+							</div>
+							<h3>
+								Upload Media
+							</h3>
+							<p>
+								Drag and Drop image or video here
+							</p>
+							<button className="upload-btn">
+								Choose File
+							</button>
+
+							<small>
+								Support JPG, PNG, MP4 and MOV
+							</small>
+						</div>
+
+						<div className="detection-footer">
+
+							<span>
+								AI DETECTION ENGINE
+							</span>
+							
+							<span className="engine-status">
+								<span></span>
+								Ready
+							</span>
+
+						</div>
+
+					</div>
+
 
 				</div>
 
@@ -50,3 +114,4 @@ function hero() {
 		</section>
 	)
 }
+export default Hero;
