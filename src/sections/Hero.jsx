@@ -26,6 +26,25 @@ function hero() {
 					THE <span>FAKE.</span>
 					
 				</h1>
+
+				<p className="Hero-description">
+					Protect yourself from digital deception.
+					FALSEFACET uses advanced atificial intelligence
+					to detect manipulate images and videos with 
+					powerful deepfake detection technology.
+
+				</p>
+
+				<div className="hero-buttons">
+
+					<button className="hero-primary-btn">
+						<UploadCloud size={18}/>
+						
+
+					</button>
+
+				</div>
+
 			</div>
 			
 		</section>
