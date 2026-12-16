@@ -17,7 +17,7 @@ function hero() {
 				
 				<div className="hero-badge">
 					
-					<ShieldCheck size={25}/>
+					<ShieldCheck size={15}/>
 					AI POWERED DEEPFAKE DETECTION				
 					</div>
 				<h1>
@@ -65,6 +65,8 @@ function hero() {
 			<div className="hero-visual">
 
 				<div className="hero-glow">
+					
+					</div>
 
 					<div className="detection-card">
 
@@ -73,45 +75,53 @@ function hero() {
 							<span>
 								FALSEFACET ANALYSIS
 							</span>
-							<div className="upload-icon">
-								<UploadCloud size={35}/>
+
 							</div>
-							<h3>
-								Upload Media
-							</h3>
-							<p>
-								Drag and Drop image or video here
-							</p>
-							<button className="upload-btn">
-								Choose File
-							</button>
 
-							<small>
-								Support JPG, PNG, MP4 and MOV
-							</small>
+							<div className="upload-area">
+
+								<div className="upload-icon">
+									<UploadCloud size={35}/>
+								</div>
+
+								<h3>
+									Upload Media
+								</h3>
+
+
+								<p>
+									Drag and Drop image or video here
+								</p>
+
+								<button className="upload-btn">
+									Choose File
+								</button>
+
+								<small>
+									Support JPG, PNG, MP4 and MOV
+								</small>
+
+							</div>
+
+							<div className="detection-footer">
+
+								<span>
+									AI DETECTION ENGINE
+								</span>
+								
+								<span className="engine-status">
+									<span></span>
+									Ready
+								</span>
+
+							</div>
+
 						</div>
 
-						<div className="detection-footer">
-
-							<span>
-								AI DETECTION ENGINE
-							</span>
-							
-							<span className="engine-status">
-								<span></span>
-								Ready
-							</span>
-
-						</div>
 
 					</div>
-
-
-				</div>
-
-			</div>
-			
-		</section>
+				
+			</section>
 	)
 }
 export default Hero;
