@@ -34,3 +34,15 @@
 .logo-highlight{
 	color: #2675ff;
 }
+.nav-links{
+	display: flex;
+	align-items: center;
+	gap: 38px;
+}
+
+.nav-links a {
+	color: #aab3c5;
+	text-align: None;
+	font-size: 14px;
+	transition: 0.3s;
+}
