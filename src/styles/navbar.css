@@ -14,3 +14,23 @@
 	z-index: 100;
 
 }
+
+.navbar-logo{
+	display: flex;
+	align-items: center;
+	gap: 10px;
+
+	color: #ffff;
+	font-size: 23px;
+	font-weight: 800;
+	text-decoration: none;
+	letter-spacing: 1px;
+}
+
+.navbar-logo svg {
+	color: #2675ff;
+
+}
+.logo-highlight{
+	color: #2675ff;
+}
